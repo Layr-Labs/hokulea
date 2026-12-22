@@ -59,6 +59,7 @@ eigenda-cert = { path = "crates/eigenda-cert" }
 # Alloy (Network)
 alloy-consensus = { version = "=2.4.2", default-features = false }
 alloy-genesis = { version = "=2.4.2", default-features = false }
+alloy-hardforks = { version = "0.4.13", default-features = false }
 alloy-primitives = { version = "1.6.0", default-features = false }
 alloy-provider = { version = "=2.4.2", default-features = false }
 alloy-rlp = { version = "0.3.16", default-features = false }

@@ -396,7 +396,7 @@ checksum = "c1ceeea6dcbbcd4e546b27700763a6f6c3b3fee30054209884f521078b6fda4f"
 dependencies = [
  "alloy-consensus 2.4.2",
  "alloy-eips 2.5.0",
- "alloy-hardforks 0.4.11",
+ "alloy-hardforks 0.4.13",
  "alloy-primitives 1.7.3",
  "alloy-rpc-types-engine 2.4.2",
  "alloy-rpc-types-eth 2.4.2",
@@ -416,7 +416,7 @@ checksum = "7b6bd5f7e5ce9858bac99275e3f548c3b63bb3e5806da0142dc0b2f518d3ec4a"
 dependencies = [
  "alloy-consensus 2.4.2",
  "alloy-eips 2.5.0",
- "alloy-hardforks 0.4.11",
+ "alloy-hardforks 0.4.13",
  "alloy-primitives 1.7.3",
  "alloy-rpc-types-engine 2.4.2",
  "alloy-rpc-types-eth 2.4.2",
@@ -473,9 +473,9 @@ dependencies = [
 
 [[package]]
 name = "alloy-hardforks"
-version = "0.4.11"
+version = "0.4.13"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7f03efb8382bf3b19f0bd0b3cdfaa59cb13e57a3a6650f75fae47645873723d5"
+checksum = "b718f59574845f33aaf1d18e68d596c0c8959f2ec537ec6b0df7961e9eb68d9d"
 dependencies = [
  "alloy-chains",
  "alloy-eip2124",
@@ -628,7 +628,7 @@ version = "0.5.0"
 source = "git+https://github.com/ethereum-optimism/optimism?tag=kona-client%2Fv1.9.0#1286a886f0853e07503b46c2d6233b6a2f623286"
 dependencies = [
  "alloy-chains",
- "alloy-hardforks 0.4.11",
+ "alloy-hardforks 0.4.13",
  "alloy-primitives 1.7.3",
  "auto_impl",
  "serde",
@@ -3117,6 +3117,7 @@ name = "canoe-verifier"
 version = "0.1.0"
 dependencies = [
  "alloy-genesis 2.4.2",
+ "alloy-hardforks 0.4.13",
  "alloy-primitives 1.7.3",
  "eigenda-cert",
  "reth-chainspec",
@@ -6127,7 +6128,7 @@ dependencies = [
  "alloy-consensus 2.4.2",
  "alloy-eips 2.5.0",
  "alloy-genesis 2.4.2",
- "alloy-hardforks 0.4.11",
+ "alloy-hardforks 0.4.13",
  "alloy-op-hardforks",
  "alloy-primitives 1.7.3",
  "alloy-sol-types",
@@ -6330,7 +6331,7 @@ dependencies = [
  "alloc-no-stdlib",
  "alloy-consensus 2.4.2",
  "alloy-eips 2.5.0",
- "alloy-hardforks 0.4.11",
+ "alloy-hardforks 0.4.13",
  "alloy-op-hardforks",
  "alloy-primitives 1.7.3",
  "alloy-rlp",
@@ -6415,7 +6416,7 @@ dependencies = [
  "alloy-chains",
  "alloy-eips 2.5.0",
  "alloy-genesis 2.4.2",
- "alloy-hardforks 0.4.11",
+ "alloy-hardforks 0.4.13",
  "alloy-op-hardforks",
  "alloy-primitives 1.7.3",
  "kona-genesis",
@@ -9156,7 +9157,7 @@ version = "2.2.0"
 source = "git+https://github.com/paradigmxyz/reth?tag=v2.2.0#88505c7fcbfdebfd3b56d88c86b62e950043c6c4"
 dependencies = [
  "alloy-eip2124",
- "alloy-hardforks 0.4.11",
+ "alloy-hardforks 0.4.13",
  "alloy-primitives 1.7.3",
  "auto_impl",
  "once_cell",

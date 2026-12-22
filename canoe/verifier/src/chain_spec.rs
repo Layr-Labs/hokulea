@@ -84,6 +84,21 @@ mod tests {
     use super::*;
 
     #[test]
+    fn mainnet_amsterdam_activates_at_scheduled_timestamp() {
+        let activation_timestamp = 1_800_974_423;
+        let post_merge_block = 27_000_000;
+
+        assert_eq!(
+            derive_chain_spec_id(1, activation_timestamp - 1, post_merge_block),
+            SpecId::OSAKA
+        );
+        assert_eq!(
+            derive_chain_spec_id(1, activation_timestamp, post_merge_block),
+            SpecId::AMSTERDAM
+        );
+    }
+
+    #[test]
     fn test_create_kurtosis_chain_spec() {
         let chain_spec = create_kurtosis_chain_spec();
         let spec_id = spec_by_timestamp_and_block_number(&chain_spec, 100, 100);
