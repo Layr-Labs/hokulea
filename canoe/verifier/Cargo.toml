@@ -4,6 +4,10 @@ description = "Eigenda canoe verifier"
 version = "0.1.0"
 edition = "2021"
 
+[package.metadata.cargo-machete]
+# The dependency sets the minimum Mainnet hardfork schedule for downstream builds.
+ignored = ["alloy-hardforks"]
+
 [dependencies]
 eigenda-cert.workspace = true
 alloy-primitives = { workspace = true }
@@ -15,8 +19,15 @@ revm-primitives = { workspace = true, optional = true }
 reth-chainspec = { workspace = true, optional = true }
 reth-evm = { workspace = true, optional = true }
 alloy-genesis = { workspace = true, optional = true }
+alloy-hardforks = { workspace = true, optional = true }
 tracing = { workspace = true }
 
 [features]
 default = ["chain-spec"]
-chain-spec = ["dep:revm-primitives", "dep:reth-chainspec", "dep:reth-evm", "dep:alloy-genesis"]
+chain-spec = [
+    "dep:revm-primitives",
+    "dep:reth-chainspec",
+    "dep:reth-evm",
+    "dep:alloy-genesis",
+    "dep:alloy-hardforks",
+]

@@ -3117,6 +3117,7 @@ name = "canoe-verifier"
 version = "0.1.0"
 dependencies = [
  "alloy-genesis 2.4.2",
+ "alloy-hardforks 0.4.13",
  "alloy-primitives 1.7.3",
  "eigenda-cert",
  "reth-chainspec",
