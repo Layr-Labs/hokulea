@@ -3972,7 +3972,7 @@ dependencies = [
 [[package]]
 name = "risc0-steel"
 version = "2.4.0"
-source = "git+https://github.com/boundless-xyz/steel.git?tag=v2.4.0#44024df785e70a21a654689f8a00e387613c6eeb"
+source = "git+https://github.com/Wollac/steel.git?rev=44024df785e70a21a654689f8a00e387613c6eeb#44024df785e70a21a654689f8a00e387613c6eeb"
 dependencies = [
  "alloy-consensus",
  "alloy-eips",
