@@ -59,6 +59,7 @@ eigenda-cert = { path = "crates/eigenda-cert" }
 # Alloy (Network)
 alloy-consensus = { version = "=2.4.2", default-features = false }
 alloy-genesis = { version = "=2.4.2", default-features = false }
+alloy-hardforks = { version = "0.4.13", default-features = false }
 alloy-primitives = { version = "1.6.0", default-features = false }
 alloy-provider = { version = "=2.4.2", default-features = false }
 alloy-rlp = { version = "0.3.16", default-features = false }
@@ -124,7 +125,8 @@ canoe-steel-verifier = { path = "./canoe/steel/verifier", default-features = fal
 
 risc0-build = { version = "3.0", features = ["docker"] }
 risc0-build-ethereum = { version = "3.0" }
-risc0-steel = { git = "https://github.com/boundless-xyz/steel.git", tag = "v2.4.0" }
+# Upstream is private. Pin the original v2.4.0 commit from a public fork.
+risc0-steel = { git = "https://github.com/Wollac/steel.git", rev = "44024df785e70a21a654689f8a00e387613c6eeb" }
 risc0-zkvm = { version = "3.0.3" }
 
 # Sp1-contract-call
